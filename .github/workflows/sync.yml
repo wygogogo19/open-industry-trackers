@@ -1,0 +1,26 @@
+name: Sync Daily Tracker Snapshots
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch live JSON and CSV snapshots
+        run: |
+          mkdir -p data
+          curl -fsSL https://mercistack.com/trackers/saas-pricing.json -o data/saas-pricing.json
+          curl -fsSL https://mercistack.com/trackers/saas-pricing.csv -o data/saas-pricing.csv
+          curl -fsSL https://industryreporthub.org/trackers/telegram-policy.json -o data/telegram-policy.json
+          curl -fsSL https://industryreporthub.org/trackers/telegram-policy.csv -o data/telegram-policy.csv
+          curl -fsSL https://chinaindustryinfo.org/api/v1/index.json -o data/cii-index.json
+      - name: Commit updated snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "chore: daily snapshot $(date -u +%Y-%m-%d)" && git push)
