@@ -1,0 +1,23 @@
+key,publisher,title,url,status,text_bytes,sha256_16,change,observed_tokens,checked_at_cst
+shopify-pricing,Shopify,Shopify pricing,https://www.shopify.com/pricing,200,17620,8c52d526d67fb2d4,changed,"$1/mo, $29 /mo, $39 /mo, $5,000, 2.9%",2026-12-26 07:50 CST
+shopify-storefront,Shopify,Shopify Storefront API,https://shopify.dev/docs/api/storefront,200,31543,4dab784515565426,unchanged,—,2026-12-26 07:50 CST
+shopify-sidekick,Shopify,Shopify Magic and Sidekick,https://www.shopify.com/magic,200,5243,e67b3e595f09050a,unchanged,$1/mo,2026-12-26 07:50 CST
+stripe-pricing,Stripe,Stripe pricing,https://stripe.com/pricing,200,13047,97ea14a94be1a413,changed,"$0.30, $2.00, $0.25, $5.00, 2.9%",2026-12-26 07:50 CST
+stripe-radar,Stripe,Stripe Radar,https://stripe.com/radar,200,10851,b35800da09a95df4,unchanged,"$24.00, $250.00, $89.00, $1.9, 0%",2026-12-26 07:50 CST
+gorgias-pricing,Gorgias,Gorgias pricing,https://www.gorgias.com/pricing,200,4331,02f725d8709f01e8,unchanged,"$40 /mo, $10/mo, $30/mo, $90 /mo, 40%",2026-12-26 07:50 CST
+tidio-pricing,Tidio,Tidio pricing,https://www.tidio.com/pricing/,200,18748,1da4c0aac612f0d9,unchanged,"$33 /mo, $390 /yr, $63 /mo, $750 /yr, 70%",2026-12-26 07:50 CST
+chatwoot-pricing,Chatwoot,Chatwoot pricing,https://www.chatwoot.com/pricing,200,5218,b8ac9b96ec4b6f4a,changed,"$0 /agent, $19 /agent, $39 /agent, $99 /agent",2026-12-26 07:50 CST
+reamaze-pricing,Re:amaze,Re:amaze pricing,https://www.reamaze.com/pricing,200,7083,633fa47211f9336e,unchanged,"$29, $26, $49, $44, 10%",2026-12-26 07:50 CST
+klaviyo-pricing,Klaviyo,Klaviyo pricing,https://www.klaviyo.com/pricing,200,23849,23cc19879556d6e9,unchanged,"$10, $5, $20 /mo, $25",2026-12-26 07:50 CST
+omnisend-pricing,Omnisend,Omnisend pricing,https://www.omnisend.com/pricing/,200,30268,05f543cdae5f17a3,changed,"$0.00, $400, $0 /mo, $11.20 /mo, 35%",2026-12-26 07:50 CST
+postscript-pricing,Postscript,Postscript pricing,https://postscript.io/pricing,200,8999,d3ef474a0043cb5d,unchanged,"$0/mo, $49, $0.00, $0.04, 30%",2026-12-26 07:50 CST
+attentive,Attentive,Attentive,https://www.attentive.com/,200,7090,885b969495c04263,unchanged,"20%, 30%",2026-12-26 07:50 CST
+yotpo-pricing,Yotpo,Yotpo pricing,https://www.yotpo.com/pricing/,200,16963,2ee6dff75e8c26e6,unchanged,"$15/mo, $199/mo",2026-12-26 07:50 CST
+skio-pricing,Skio,Skio pricing,https://skio.com/pricing,200,5613,ec2bef40dde2a985,unchanged,1.25%,2026-12-26 07:50 CST
+algolia-pricing,Algolia,Algolia pricing,https://www.algolia.com/pricing/,200,16598,c2424ae610f78305,unchanged,"$1.75, $0.40, $0.50, $0.60, 99.99%",2026-12-26 07:50 CST
+searchanise,Searchanise,Searchanise pricing,https://searchanise.io/pricing/,200,89297,49de020ebafe88af,changed,"$291, $349 /mo, $174, $209 /mo, 17%",2026-12-26 07:50 CST
+northbeam,Northbeam,Northbeam pricing,https://www.northbeam.io/pricing,200,4920,1acf177f341ac255,unchanged,"$200, $50,000, $1.5, $100,000, 3.5%",2026-12-26 07:50 CST
+elevar,Elevar,Elevar pricing,https://getelevar.com/pricing/,200,8828,66e921df41d0bec7,unchanged,"$0/mo, $225/mo, $650/mo, $1,250/mo",2026-12-26 07:50 CST
+shipbob,ShipBob,ShipBob pricing,https://www.shipbob.com/pricing/,200,6275,f3c2db24a9e6e8d8,unchanged,"$1.5, $2/order",2026-12-26 07:50 CST
+replo,Replo,Replo pricing,https://www.replo.app/pricing,200,5749,c9556f11580fbb4d,unchanged,"$99, $0, $99 /mo, $499 /mo, 2.9%",2026-12-26 07:50 CST
+rebuy,Rebuy,Rebuy pricing,https://www.rebuyengine.com/pricing,200,10317,97b3bb4286845d4b,unchanged,"$3.8, $45, $25, $35, 10%",2026-12-26 07:50 CST
