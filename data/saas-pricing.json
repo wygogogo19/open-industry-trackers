@@ -1,0 +1,308 @@
+{
+  "updated_at_cst": "2026-12-26 07:50 CST",
+  "date": "2026-12-26",
+  "count": 22,
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "title": "Shopify pricing",
+      "url": "https://www.shopify.com/pricing",
+      "old_hash": "3ca886bd09437d3a",
+      "new_hash": "8c52d526d67fb2d4"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Stripe pricing",
+      "url": "https://stripe.com/pricing",
+      "old_hash": "0910f86923120b32",
+      "new_hash": "97ea14a94be1a413"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Chatwoot pricing",
+      "url": "https://www.chatwoot.com/pricing",
+      "old_hash": "de33ba3abe58ddb5",
+      "new_hash": "b8ac9b96ec4b6f4a"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Omnisend pricing",
+      "url": "https://www.omnisend.com/pricing/",
+      "old_hash": "5ec4968e18a98d4b",
+      "new_hash": "05f543cdae5f17a3"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Searchanise pricing",
+      "url": "https://searchanise.io/pricing/",
+      "old_hash": "331d89227a3805b0",
+      "new_hash": "49de020ebafe88af"
+    }
+  ],
+  "rows": [
+    {
+      "key": "shopify-pricing",
+      "publisher": "Shopify",
+      "title": "Shopify pricing",
+      "url": "https://www.shopify.com/pricing",
+      "status": 200,
+      "text_bytes": 17620,
+      "sha256_16": "8c52d526d67fb2d4",
+      "observed_tokens": "$1/mo, $29 /mo, $39 /mo, $5,000, 2.9%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "changed"
+    },
+    {
+      "key": "shopify-storefront",
+      "publisher": "Shopify",
+      "title": "Shopify Storefront API",
+      "url": "https://shopify.dev/docs/api/storefront",
+      "status": 200,
+      "text_bytes": 31543,
+      "sha256_16": "4dab784515565426",
+      "observed_tokens": "—",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "shopify-sidekick",
+      "publisher": "Shopify",
+      "title": "Shopify Magic and Sidekick",
+      "url": "https://www.shopify.com/magic",
+      "status": 200,
+      "text_bytes": 5243,
+      "sha256_16": "e67b3e595f09050a",
+      "observed_tokens": "$1/mo",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "stripe-pricing",
+      "publisher": "Stripe",
+      "title": "Stripe pricing",
+      "url": "https://stripe.com/pricing",
+      "status": 200,
+      "text_bytes": 13047,
+      "sha256_16": "97ea14a94be1a413",
+      "observed_tokens": "$0.30, $2.00, $0.25, $5.00, 2.9%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "changed"
+    },
+    {
+      "key": "stripe-radar",
+      "publisher": "Stripe",
+      "title": "Stripe Radar",
+      "url": "https://stripe.com/radar",
+      "status": 200,
+      "text_bytes": 10851,
+      "sha256_16": "b35800da09a95df4",
+      "observed_tokens": "$24.00, $250.00, $89.00, $1.9, 0%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "gorgias-pricing",
+      "publisher": "Gorgias",
+      "title": "Gorgias pricing",
+      "url": "https://www.gorgias.com/pricing",
+      "status": 200,
+      "text_bytes": 4331,
+      "sha256_16": "02f725d8709f01e8",
+      "observed_tokens": "$40 /mo, $10/mo, $30/mo, $90 /mo, 40%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "tidio-pricing",
+      "publisher": "Tidio",
+      "title": "Tidio pricing",
+      "url": "https://www.tidio.com/pricing/",
+      "status": 200,
+      "text_bytes": 18748,
+      "sha256_16": "1da4c0aac612f0d9",
+      "observed_tokens": "$33 /mo, $390 /yr, $63 /mo, $750 /yr, 70%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "chatwoot-pricing",
+      "publisher": "Chatwoot",
+      "title": "Chatwoot pricing",
+      "url": "https://www.chatwoot.com/pricing",
+      "status": 200,
+      "text_bytes": 5218,
+      "sha256_16": "b8ac9b96ec4b6f4a",
+      "observed_tokens": "$0 /agent, $19 /agent, $39 /agent, $99 /agent",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "changed"
+    },
+    {
+      "key": "reamaze-pricing",
+      "publisher": "Re:amaze",
+      "title": "Re:amaze pricing",
+      "url": "https://www.reamaze.com/pricing",
+      "status": 200,
+      "text_bytes": 7083,
+      "sha256_16": "633fa47211f9336e",
+      "observed_tokens": "$29, $26, $49, $44, 10%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "klaviyo-pricing",
+      "publisher": "Klaviyo",
+      "title": "Klaviyo pricing",
+      "url": "https://www.klaviyo.com/pricing",
+      "status": 200,
+      "text_bytes": 23849,
+      "sha256_16": "23cc19879556d6e9",
+      "observed_tokens": "$10, $5, $20 /mo, $25",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "omnisend-pricing",
+      "publisher": "Omnisend",
+      "title": "Omnisend pricing",
+      "url": "https://www.omnisend.com/pricing/",
+      "status": 200,
+      "text_bytes": 30268,
+      "sha256_16": "05f543cdae5f17a3",
+      "observed_tokens": "$0.00, $400, $0 /mo, $11.20 /mo, 35%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "changed"
+    },
+    {
+      "key": "postscript-pricing",
+      "publisher": "Postscript",
+      "title": "Postscript pricing",
+      "url": "https://postscript.io/pricing",
+      "status": 200,
+      "text_bytes": 8999,
+      "sha256_16": "d3ef474a0043cb5d",
+      "observed_tokens": "$0/mo, $49, $0.00, $0.04, 30%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "attentive",
+      "publisher": "Attentive",
+      "title": "Attentive",
+      "url": "https://www.attentive.com/",
+      "status": 200,
+      "text_bytes": 7090,
+      "sha256_16": "885b969495c04263",
+      "observed_tokens": "20%, 30%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "yotpo-pricing",
+      "publisher": "Yotpo",
+      "title": "Yotpo pricing",
+      "url": "https://www.yotpo.com/pricing/",
+      "status": 200,
+      "text_bytes": 16963,
+      "sha256_16": "2ee6dff75e8c26e6",
+      "observed_tokens": "$15/mo, $199/mo",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "skio-pricing",
+      "publisher": "Skio",
+      "title": "Skio pricing",
+      "url": "https://skio.com/pricing",
+      "status": 200,
+      "text_bytes": 5613,
+      "sha256_16": "ec2bef40dde2a985",
+      "observed_tokens": "1.25%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "algolia-pricing",
+      "publisher": "Algolia",
+      "title": "Algolia pricing",
+      "url": "https://www.algolia.com/pricing/",
+      "status": 200,
+      "text_bytes": 16598,
+      "sha256_16": "c2424ae610f78305",
+      "observed_tokens": "$1.75, $0.40, $0.50, $0.60, 99.99%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "searchanise",
+      "publisher": "Searchanise",
+      "title": "Searchanise pricing",
+      "url": "https://searchanise.io/pricing/",
+      "status": 200,
+      "text_bytes": 89297,
+      "sha256_16": "49de020ebafe88af",
+      "observed_tokens": "$291, $349 /mo, $174, $209 /mo, 17%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "changed"
+    },
+    {
+      "key": "northbeam",
+      "publisher": "Northbeam",
+      "title": "Northbeam pricing",
+      "url": "https://www.northbeam.io/pricing",
+      "status": 200,
+      "text_bytes": 4920,
+      "sha256_16": "1acf177f341ac255",
+      "observed_tokens": "$200, $50,000, $1.5, $100,000, 3.5%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "elevar",
+      "publisher": "Elevar",
+      "title": "Elevar pricing",
+      "url": "https://getelevar.com/pricing/",
+      "status": 200,
+      "text_bytes": 8828,
+      "sha256_16": "66e921df41d0bec7",
+      "observed_tokens": "$0/mo, $225/mo, $650/mo, $1,250/mo",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "shipbob",
+      "publisher": "ShipBob",
+      "title": "ShipBob pricing",
+      "url": "https://www.shipbob.com/pricing/",
+      "status": 200,
+      "text_bytes": 6275,
+      "sha256_16": "f3c2db24a9e6e8d8",
+      "observed_tokens": "$1.5, $2/order",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "replo",
+      "publisher": "Replo",
+      "title": "Replo pricing",
+      "url": "https://www.replo.app/pricing",
+      "status": 200,
+      "text_bytes": 5749,
+      "sha256_16": "c9556f11580fbb4d",
+      "observed_tokens": "$99, $0, $99 /mo, $499 /mo, 2.9%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    },
+    {
+      "key": "rebuy",
+      "publisher": "Rebuy",
+      "title": "Rebuy pricing",
+      "url": "https://www.rebuyengine.com/pricing",
+      "status": 200,
+      "text_bytes": 10317,
+      "sha256_16": "97b3bb4286845d4b",
+      "observed_tokens": "$3.8, $45, $25, $35, 10%",
+      "checked_at_cst": "2026-12-26 07:50 CST",
+      "change": "unchanged"
+    }
+  ]
+}
