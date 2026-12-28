@@ -1,28 +1,28 @@
 {
-  "updated_at_cst": "2026-12-27 07:50 CST",
-  "date": "2026-12-27",
+  "updated_at_cst": "2026-12-28 07:50 CST",
+  "date": "2026-12-28",
   "count": 21,
   "changes": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "title": "TON Documentation",
       "url": "https://docs.ton.org/",
-      "old_hash": "6937805a1630d429",
-      "new_hash": "225115e6573df92d"
+      "old_hash": "225115e6573df92d",
+      "new_hash": "6c735c17f77d8122"
     },
     {
-      "date": "2026-12-27",
-      "title": "Jettons overview (TON)",
-      "url": "https://docs.ton.org/standard/tokens/jettons/overview",
-      "old_hash": "6714124c58c4b7e4",
-      "new_hash": "383006fb3b48ae0d"
-    },
-    {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "title": "Model Context Protocol specification (2025-06-18)",
       "url": "https://modelcontextprotocol.io/specification/2025-06-18",
-      "old_hash": "88d5aa5ec34b5ae4",
-      "new_hash": "38bda01dff37034d"
+      "old_hash": "38bda01dff37034d",
+      "new_hash": "87816f1c7647fa65"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "How to avoid a scam",
+      "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+      "old_hash": "bc897d4b4a394ca1",
+      "new_hash": "e62f2071765d415d"
     }
   ],
   "rows": [
@@ -35,7 +35,7 @@
       "text_bytes": 8342,
       "sha256_16": "444447bec2003bcb",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -47,7 +47,7 @@
       "text_bytes": 200677,
       "sha256_16": "2008b79c195d068b",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -59,7 +59,7 @@
       "text_bytes": 55801,
       "sha256_16": "3fbfb18fd39c0feb",
       "observed_tokens": "50%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -71,7 +71,7 @@
       "text_bytes": 98116,
       "sha256_16": "a31e35af541bacd8",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -83,7 +83,7 @@
       "text_bytes": 19534,
       "sha256_16": "43dcb1bf42a0082b",
       "observed_tokens": "$1.58, $15,750.39, $1.39, $13,938.70, 2.9%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -95,7 +95,7 @@
       "text_bytes": 14060,
       "sha256_16": "c6b338680ac19b76",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -107,7 +107,7 @@
       "text_bytes": 21111,
       "sha256_16": "5ff2dd598d0c259b",
       "observed_tokens": "30%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -119,7 +119,7 @@
       "text_bytes": 11933,
       "sha256_16": "e2584894394ceb80",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -131,7 +131,7 @@
       "text_bytes": 4609,
       "sha256_16": "84660dba39ac56a2",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -143,7 +143,7 @@
       "text_bytes": 97051,
       "sha256_16": "8c2fe91c9edc267f",
       "observed_tokens": "$300,000, $100, $100,000, 50%, 85%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -155,7 +155,7 @@
       "text_bytes": 14898,
       "sha256_16": "9ed39b533b247fff",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -167,7 +167,7 @@
       "text_bytes": 9749,
       "sha256_16": "88100f9efebb1075",
       "observed_tokens": "85%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -179,7 +179,7 @@
       "text_bytes": 50550,
       "sha256_16": "f243917e0d40e551",
       "observed_tokens": "15%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -191,7 +191,7 @@
       "text_bytes": 7180,
       "sha256_16": "b5a97a591a63a646",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -200,10 +200,10 @@
       "title": "TON Documentation",
       "url": "https://docs.ton.org/",
       "status": 200,
-      "text_bytes": 6688,
-      "sha256_16": "225115e6573df92d",
+      "text_bytes": 6729,
+      "sha256_16": "6c735c17f77d8122",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "changed"
     },
     {
@@ -215,8 +215,8 @@
       "text_bytes": 3299,
       "sha256_16": "383006fb3b48ae0d",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
-      "change": "changed"
+      "checked_at_cst": "2026-12-28 07:50 CST",
+      "change": "unchanged"
     },
     {
       "key": "fragment",
@@ -227,7 +227,7 @@
       "text_bytes": 26692,
       "sha256_16": "915a296dc840d26a",
       "observed_tokens": "5%",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -237,9 +237,9 @@
       "url": "https://modelcontextprotocol.io/specification/2025-06-18",
       "status": 200,
       "text_bytes": 46809,
-      "sha256_16": "38bda01dff37034d",
+      "sha256_16": "87816f1c7647fa65",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "changed"
     },
     {
@@ -251,7 +251,7 @@
       "text_bytes": 4357,
       "sha256_16": "eacbcf9852dbc795",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -263,7 +263,7 @@
       "text_bytes": 12224,
       "sha256_16": "1f4dca4a3fe2e0a1",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
+      "checked_at_cst": "2026-12-28 07:50 CST",
       "change": "unchanged"
     },
     {
@@ -272,11 +272,11 @@
       "title": "How to avoid a scam",
       "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
       "status": 200,
-      "text_bytes": 4254,
-      "sha256_16": "bc897d4b4a394ca1",
+      "text_bytes": 4322,
+      "sha256_16": "e62f2071765d415d",
       "observed_tokens": "—",
-      "checked_at_cst": "2026-12-27 07:50 CST",
-      "change": "unchanged"
+      "checked_at_cst": "2026-12-28 07:50 CST",
+      "change": "changed"
     }
   ]
 }

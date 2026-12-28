@@ -1,22 +1,22 @@
 key,publisher,title,url,status,text_bytes,sha256_16,change,observed_tokens,checked_at_cst
-tg-bots-intro,Telegram,Telegram Bots: An introduction for developers,https://core.telegram.org/bots,200,8342,444447bec2003bcb,unchanged,—,2026-12-27 07:50 CST
-tg-bot-api,Telegram,Telegram Bot API reference,https://core.telegram.org/bots/api,200,200677,2008b79c195d068b,unchanged,—,2026-12-27 07:50 CST
-tg-bot-features,Telegram,Bot features,https://core.telegram.org/bots/features,200,55801,3fbfb18fd39c0feb,unchanged,50%,2026-12-27 07:50 CST
-tg-webapps,Telegram,Telegram Mini Apps,https://core.telegram.org/bots/webapps,200,98116,a31e35af541bacd8,unchanged,—,2026-12-27 07:50 CST
-tg-payments,Telegram,Payments (bots),https://core.telegram.org/bots/payments,200,19534,43dcb1bf42a0082b,unchanged,"$1.58, $15,750.39, $1.39, $13,938.70, 2.9%",2026-12-27 07:50 CST
-tg-stars,Telegram,Payments in Telegram Stars (digital goods),https://core.telegram.org/bots/payments-stars,200,14060,c6b338680ac19b76,unchanged,—,2026-12-27 07:50 CST
-tg-api-stars,Telegram,Telegram Stars (API),https://core.telegram.org/api/stars,200,21111,5ff2dd598d0c259b,unchanged,30%,2026-12-27 07:50 CST
-tg-api-referrals,Telegram,Affiliate programs for bots,https://core.telegram.org/api/bots/referrals,200,11933,e2584894394ceb80,unchanged,—,2026-12-27 07:50 CST
-tg-faq-channels,Telegram,Telegram Channels FAQ,https://telegram.org/faq_channels,200,4609,84660dba39ac56a2,unchanged,—,2026-12-27 07:50 CST
-tg-faq,Telegram,Telegram FAQ,https://telegram.org/faq,200,97051,8c2fe91c9edc267f,unchanged,"$300,000, $100, $100,000, 50%, 85%",2026-12-27 07:50 CST
-tg-tos,Telegram,Telegram Terms of Service,https://telegram.org/tos,200,14898,9ed39b533b247fff,unchanged,—,2026-12-27 07:50 CST
-tg-tos-stars,Telegram,Telegram Stars Terms,https://telegram.org/tos/stars,200,9749,88100f9efebb1075,unchanged,85%,2026-12-27 07:50 CST
-tg-tos-bots,Telegram,Telegram Terms for Bot Developers,https://telegram.org/tos/bot-developers,200,50550,f243917e0d40e551,unchanged,15%,2026-12-27 07:50 CST
-eu-dsa-tg,Telegram,Telegram EU DSA information,https://telegram.org/tos/eu-dsa,200,7180,b5a97a591a63a646,unchanged,—,2026-12-27 07:50 CST
-ton-docs,TON Foundation,TON Documentation,https://docs.ton.org/,200,6688,225115e6573df92d,changed,—,2026-12-27 07:50 CST
-ton-jettons,TON Foundation,Jettons overview (TON),https://docs.ton.org/standard/tokens/jettons/overview,200,3299,383006fb3b48ae0d,changed,—,2026-12-27 07:50 CST
-fragment,Fragment,About Fragment,https://fragment.com/about,200,26692,915a296dc840d26a,unchanged,5%,2026-12-27 07:50 CST
-mcp-spec,Model Context Protocol,Model Context Protocol specification (2025-06-18),https://modelcontextprotocol.io/specification/2025-06-18,200,46809,38bda01dff37034d,changed,—,2026-12-27 07:50 CST
-x402,x402 Foundation,x402: an open standard for internet payments,https://www.x402.org/,200,4357,eacbcf9852dbc795,unchanged,—,2026-12-27 07:50 CST
-llmstxt,llmstxt.org,The /llms.txt file proposal,https://llmstxt.org/,200,12224,1f4dca4a3fe2e0a1,unchanged,—,2026-12-27 07:50 CST
-ftc-imposter,U.S. Federal Trade Commission,How to avoid a scam,https://consumer.ftc.gov/articles/how-avoid-scam,200,4254,bc897d4b4a394ca1,unchanged,—,2026-12-27 07:50 CST
+tg-bots-intro,Telegram,Telegram Bots: An introduction for developers,https://core.telegram.org/bots,200,8342,444447bec2003bcb,unchanged,—,2026-12-28 07:50 CST
+tg-bot-api,Telegram,Telegram Bot API reference,https://core.telegram.org/bots/api,200,200677,2008b79c195d068b,unchanged,—,2026-12-28 07:50 CST
+tg-bot-features,Telegram,Bot features,https://core.telegram.org/bots/features,200,55801,3fbfb18fd39c0feb,unchanged,50%,2026-12-28 07:50 CST
+tg-webapps,Telegram,Telegram Mini Apps,https://core.telegram.org/bots/webapps,200,98116,a31e35af541bacd8,unchanged,—,2026-12-28 07:50 CST
+tg-payments,Telegram,Payments (bots),https://core.telegram.org/bots/payments,200,19534,43dcb1bf42a0082b,unchanged,"$1.58, $15,750.39, $1.39, $13,938.70, 2.9%",2026-12-28 07:50 CST
+tg-stars,Telegram,Payments in Telegram Stars (digital goods),https://core.telegram.org/bots/payments-stars,200,14060,c6b338680ac19b76,unchanged,—,2026-12-28 07:50 CST
+tg-api-stars,Telegram,Telegram Stars (API),https://core.telegram.org/api/stars,200,21111,5ff2dd598d0c259b,unchanged,30%,2026-12-28 07:50 CST
+tg-api-referrals,Telegram,Affiliate programs for bots,https://core.telegram.org/api/bots/referrals,200,11933,e2584894394ceb80,unchanged,—,2026-12-28 07:50 CST
+tg-faq-channels,Telegram,Telegram Channels FAQ,https://telegram.org/faq_channels,200,4609,84660dba39ac56a2,unchanged,—,2026-12-28 07:50 CST
+tg-faq,Telegram,Telegram FAQ,https://telegram.org/faq,200,97051,8c2fe91c9edc267f,unchanged,"$300,000, $100, $100,000, 50%, 85%",2026-12-28 07:50 CST
+tg-tos,Telegram,Telegram Terms of Service,https://telegram.org/tos,200,14898,9ed39b533b247fff,unchanged,—,2026-12-28 07:50 CST
+tg-tos-stars,Telegram,Telegram Stars Terms,https://telegram.org/tos/stars,200,9749,88100f9efebb1075,unchanged,85%,2026-12-28 07:50 CST
+tg-tos-bots,Telegram,Telegram Terms for Bot Developers,https://telegram.org/tos/bot-developers,200,50550,f243917e0d40e551,unchanged,15%,2026-12-28 07:50 CST
+eu-dsa-tg,Telegram,Telegram EU DSA information,https://telegram.org/tos/eu-dsa,200,7180,b5a97a591a63a646,unchanged,—,2026-12-28 07:50 CST
+ton-docs,TON Foundation,TON Documentation,https://docs.ton.org/,200,6729,6c735c17f77d8122,changed,—,2026-12-28 07:50 CST
+ton-jettons,TON Foundation,Jettons overview (TON),https://docs.ton.org/standard/tokens/jettons/overview,200,3299,383006fb3b48ae0d,unchanged,—,2026-12-28 07:50 CST
+fragment,Fragment,About Fragment,https://fragment.com/about,200,26692,915a296dc840d26a,unchanged,5%,2026-12-28 07:50 CST
+mcp-spec,Model Context Protocol,Model Context Protocol specification (2025-06-18),https://modelcontextprotocol.io/specification/2025-06-18,200,46809,87816f1c7647fa65,changed,—,2026-12-28 07:50 CST
+x402,x402 Foundation,x402: an open standard for internet payments,https://www.x402.org/,200,4357,eacbcf9852dbc795,unchanged,—,2026-12-28 07:50 CST
+llmstxt,llmstxt.org,The /llms.txt file proposal,https://llmstxt.org/,200,12224,1f4dca4a3fe2e0a1,unchanged,—,2026-12-28 07:50 CST
+ftc-imposter,U.S. Federal Trade Commission,How to avoid a scam,https://consumer.ftc.gov/articles/how-avoid-scam,200,4322,e62f2071765d415d,changed,—,2026-12-28 07:50 CST

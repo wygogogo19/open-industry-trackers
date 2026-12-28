@@ -1,9 +1,18 @@
 {
   "site": "中国产业信息网",
   "url": "https://chinaindustryinfo.org/",
-  "published_articles": 26,
+  "published_articles": 27,
   "categories": 42,
   "latest": [
+    {
+      "id": 27,
+      "ciin_code": "CIIN-20261228-0001",
+      "title": "数字服务平台合规与监管框架拆解：欧盟DSA程序义务与美国FTC反欺诈提示",
+      "category_slug": "xw-zc",
+      "published_at": "2026-12-28 09:01:01",
+      "url": "https://chinaindustryinfo.org/a/27",
+      "md_url": "https://chinaindustryinfo.org/a/27.md"
+    },
     {
       "id": 26,
       "ciin_code": "CIIN-20261227-0001",
@@ -174,15 +183,6 @@
       "published_at": "2026-12-25 14:28:42",
       "url": "https://chinaindustryinfo.org/a/11",
       "md_url": "https://chinaindustryinfo.org/a/11.md"
-    },
-    {
-      "id": 12,
-      "ciin_code": "CIIN-20261225-0012",
-      "title": "中国制造技术创新：中试平台建设与科技成果工程化转化机制",
-      "category_slug": "zgzz-cx",
-      "published_at": "2026-12-25 14:10:42",
-      "url": "https://chinaindustryinfo.org/a/12",
-      "md_url": "https://chinaindustryinfo.org/a/12.md"
     }
   ]
 }
