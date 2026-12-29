@@ -1,9 +1,18 @@
 {
   "site": "中国产业信息网",
   "url": "https://chinaindustryinfo.org/",
-  "published_articles": 27,
+  "published_articles": 28,
   "categories": 42,
   "latest": [
+    {
+      "id": 28,
+      "ciin_code": "CIIN-20261229-0001",
+      "title": "Telegram Stars 结算与 Bot 支付风控：官方接口规则、争议处理与合规边界深度解读",
+      "category_slug": "data-tj",
+      "published_at": "2026-12-29 09:01:23",
+      "url": "https://chinaindustryinfo.org/a/28",
+      "md_url": "https://chinaindustryinfo.org/a/28.md"
+    },
     {
       "id": 27,
       "ciin_code": "CIIN-20261228-0001",
@@ -174,15 +183,6 @@
       "published_at": "2026-12-25 14:46:42",
       "url": "https://chinaindustryinfo.org/a/10",
       "md_url": "https://chinaindustryinfo.org/a/10.md"
-    },
-    {
-      "id": 11,
-      "ciin_code": "CIIN-20261225-0011",
-      "title": "各地产经动态追踪口径说明：数据对齐与跨区域可比性原则",
-      "category_slug": "xy-gd",
-      "published_at": "2026-12-25 14:28:42",
-      "url": "https://chinaindustryinfo.org/a/11",
-      "md_url": "https://chinaindustryinfo.org/a/11.md"
     }
   ]
 }
