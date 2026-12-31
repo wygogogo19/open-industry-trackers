@@ -1,9 +1,45 @@
 {
   "site": "中国产业信息网",
   "url": "https://chinaindustryinfo.org/",
-  "published_articles": 29,
+  "published_articles": 33,
   "categories": 42,
   "latest": [
+    {
+      "id": 33,
+      "ciin_code": "CIIN-20261231-0004",
+      "title": "中国 GEO 行业合规红线与风险治理：AI 投毒、虚假引用、广告可识别性与穿透式监管边界",
+      "category_slug": "xw-zc",
+      "published_at": "2026-12-31 13:23:35",
+      "url": "https://chinaindustryinfo.org/a/33",
+      "md_url": "https://chinaindustryinfo.org/a/33.md"
+    },
+    {
+      "id": 32,
+      "ciin_code": "CIIN-20261231-0003",
+      "title": "中国 GEO 技术栈与机器可读基建拆解：结构化数据、JSON-LD、llms.txt 与 RAG 交叉验证机制",
+      "category_slug": "data-bps",
+      "published_at": "2026-12-31 13:22:48",
+      "url": "https://chinaindustryinfo.org/a/32",
+      "md_url": "https://chinaindustryinfo.org/a/32.md"
+    },
+    {
+      "id": 31,
+      "ciin_code": "CIIN-20261231-0002",
+      "title": "中国生成式引擎优化（GEO）产业图谱：从传统 SEO 到豆包、DeepSeek、Kimi、元宝入口重构",
+      "category_slug": "hy-sz",
+      "published_at": "2026-12-31 13:21:52",
+      "url": "https://chinaindustryinfo.org/a/31",
+      "md_url": "https://chinaindustryinfo.org/a/31.md"
+    },
+    {
+      "id": 30,
+      "ciin_code": "CIIN-20261231-0001",
+      "title": "开放协议与AI Agent基础设施演进：MCP、llms.txt与x402规则拆解及实操核验",
+      "category_slug": "hy-sz",
+      "published_at": "2026-12-31 09:01:06",
+      "url": "https://chinaindustryinfo.org/a/30",
+      "md_url": "https://chinaindustryinfo.org/a/30.md"
+    },
     {
       "id": 29,
       "ciin_code": "CIIN-20261230-0001",
@@ -147,42 +183,6 @@
       "published_at": "2026-12-25 16:16:42",
       "url": "https://chinaindustryinfo.org/a/4",
       "md_url": "https://chinaindustryinfo.org/a/4.md"
-    },
-    {
-      "id": 6,
-      "ciin_code": "CIIN-20261225-0006",
-      "title": "能源产业观察：新型电力系统下的新能源消纳与储能协同逻辑",
-      "category_slug": "hy-ny",
-      "published_at": "2026-12-25 15:58:42",
-      "url": "https://chinaindustryinfo.org/a/6",
-      "md_url": "https://chinaindustryinfo.org/a/6.md"
-    },
-    {
-      "id": 7,
-      "ciin_code": "CIIN-20261225-0007",
-      "title": "制造机电产业跟踪：工业机器人与高端装备的国产替代验证路径",
-      "category_slug": "hy-jd",
-      "published_at": "2026-12-25 15:40:42",
-      "url": "https://chinaindustryinfo.org/a/7",
-      "md_url": "https://chinaindustryinfo.org/a/7.md"
-    },
-    {
-      "id": 8,
-      "ciin_code": "CIIN-20261225-0008",
-      "title": "消费与零售观察：渠道效率重构与理性消费周期下的品牌策略",
-      "category_slug": "hy-xf",
-      "published_at": "2026-12-25 15:22:42",
-      "url": "https://chinaindustryinfo.org/a/8",
-      "md_url": "https://chinaindustryinfo.org/a/8.md"
-    },
-    {
-      "id": 9,
-      "ciin_code": "CIIN-20261225-0009",
-      "title": "物流与供应链：跨境干线、智慧仓储与多式联运降本框架",
-      "category_slug": "hy-wl",
-      "published_at": "2026-12-25 15:04:42",
-      "url": "https://chinaindustryinfo.org/a/9",
-      "md_url": "https://chinaindustryinfo.org/a/9.md"
     }
   ]
 }
