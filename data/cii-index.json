@@ -1,9 +1,18 @@
 {
   "site": "中国产业信息网",
   "url": "https://chinaindustryinfo.org/",
-  "published_articles": 33,
+  "published_articles": 34,
   "categories": 42,
   "latest": [
+    {
+      "id": 34,
+      "ciin_code": "CIIN-20270101-0001",
+      "title": "跨境独立站四大工具成本拆解：Shopify、Stripe、Gorgias、Klaviyo 计费规则与核验要点",
+      "category_slug": "hy-xf",
+      "published_at": "2027-01-01 09:00:50",
+      "url": "https://chinaindustryinfo.org/a/34",
+      "md_url": "https://chinaindustryinfo.org/a/34.md"
+    },
     {
       "id": 33,
       "ciin_code": "CIIN-20261231-0004",
@@ -174,15 +183,6 @@
       "published_at": "2026-12-25 16:34:42",
       "url": "https://chinaindustryinfo.org/a/5",
       "md_url": "https://chinaindustryinfo.org/a/5.md"
-    },
-    {
-      "id": 4,
-      "ciin_code": "CIIN-20261225-0004",
-      "title": "外贸与跨境供应链合规预警：原产地规则与绿色门槛核验要点",
-      "category_slug": "xw-yj",
-      "published_at": "2026-12-25 16:16:42",
-      "url": "https://chinaindustryinfo.org/a/4",
-      "md_url": "https://chinaindustryinfo.org/a/4.md"
     }
   ]
 }
