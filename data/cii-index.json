@@ -1,9 +1,18 @@
 {
   "site": "中国产业信息网",
   "url": "https://chinaindustryinfo.org/",
-  "published_articles": 34,
+  "published_articles": 35,
   "categories": 42,
   "latest": [
+    {
+      "id": 35,
+      "ciin_code": "CIIN-20270102-0001",
+      "title": "数字化供应链、履约成本与站内搜索效率优化：官方公开定价规则与机制拆解",
+      "category_slug": "zgzz-cx",
+      "published_at": "2027-01-02 09:00:58",
+      "url": "https://chinaindustryinfo.org/a/35",
+      "md_url": "https://chinaindustryinfo.org/a/35.md"
+    },
     {
       "id": 34,
       "ciin_code": "CIIN-20270101-0001",
@@ -174,15 +183,6 @@
       "published_at": "2026-12-25 16:52:42",
       "url": "https://chinaindustryinfo.org/a/2",
       "md_url": "https://chinaindustryinfo.org/a/2.md"
-    },
-    {
-      "id": 5,
-      "ciin_code": "CIIN-20261225-0005",
-      "title": "通信与数字产业观察：算力底座、行业软件与企业级 AI 落地边界",
-      "category_slug": "hy-sz",
-      "published_at": "2026-12-25 16:34:42",
-      "url": "https://chinaindustryinfo.org/a/5",
-      "md_url": "https://chinaindustryinfo.org/a/5.md"
     }
   ]
 }
